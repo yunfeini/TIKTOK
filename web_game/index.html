@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>吃啥 - 异星料理生存</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="topbar">
+      <div>
+        <p class="eyebrow">G·克劳德·P·婕梅尼·T</p>
+        <h1>吃啥</h1>
+      </div>
+      <div class="timeline">
+        <span id="runLabel">第1周目</span>
+        <span id="dayLabel">第1天</span>
+        <span id="slotLabel">上午</span>
+        <span id="rescueLabel">距离救援 33 天</span>
+        <span id="sampleLabel">样本 0</span>
+      </div>
+      <button id="startGame" class="primary">重新开始</button>
+    </section>
+
+    <section class="status-strip" aria-label="婕梅尼状态">
+      <div class="meter">
+        <span>饥饿值</span>
+        <strong id="hungerText">100</strong>
+        <i><b id="hungerBar"></b></i>
+      </div>
+      <div class="meter">
+        <span>健康值</span>
+        <strong id="healthText">100</strong>
+        <i><b id="healthBar"></b></i>
+      </div>
+      <div class="meter">
+        <span>心情值</span>
+        <strong id="moodText">100</strong>
+        <i><b id="moodBar"></b></i>
+      </div>
+    </section>
+
+    <section class="board">
+      <aside class="map-panel">
+        <div class="panel-head">
+          <h2>地区地图</h2>
+          <button id="forageBtn">采集</button>
+        </div>
+        <div id="regionMap" class="region-map"></div>
+        <div class="region-info">
+          <h3 id="regionName">选择地区</h3>
+          <p id="regionDesc">hover 或点击地区查看简介与产出倾向。</p>
+          <div id="regionBias" class="bias-grid"></div>
+        </div>
+      </aside>
+
+      <section class="stage">
+        <div class="character-zone">
+          <img id="girlImage" src="/static/assets/guest.svg" alt="婕梅尼占位图" />
+          <div class="speech">
+            <h2>婕梅尼评价</h2>
+            <p id="reviewArea">救援信号已经发出。婕梅尼正在等你决定今天吃什么。</p>
+          </div>
+        </div>
+
+        <div class="kitchen-zone">
+          <div class="panel-head">
+            <h2>厨房</h2>
+            <button id="feedBtn" class="primary">喂菜</button>
+          </div>
+          <div class="dish-preview">
+            <img id="finalImage" src="/static/assets/final_placeholder.svg" alt="料理占位图" />
+            <div>
+              <p class="eyebrow">本回合料理</p>
+              <strong id="scoreArea">尚未投喂</strong>
+              <pre id="breakdownArea"></pre>
+              <h3>料理过程与成品</h3>
+              <p id="cookingDescription" class="dish-description">厨房托盘还是空的。</p>
+            </div>
+          </div>
+          <div>
+            <h3>厨具</h3>
+            <div id="toolList" class="tool-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="inventory-panel">
+        <div class="panel-head">
+          <h2>背包</h2>
+          <button id="companionBtn">陪她玩</button>
+        </div>
+        <div id="shopPanel" class="shop-panel">
+          <h3>一次性道具屋</h3>
+          <div id="shopList" class="shop-list"></div>
+        </div>
+        <div id="inventoryGrid" class="inventory-grid"></div>
+        <div class="panel-foot">
+          <h3>操作记录</h3>
+          <pre id="log" class="log"></pre>
+        </div>
+      </aside>
+    </section>
+
+    <div id="cookingOverlay" class="cooking-overlay" hidden>
+      <div class="animation-card">
+        <div class="placeholder-animation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <h2>正在烹饪与品鉴</h2>
+        <p>锅具震动、食材重组，婕梅尼正在小心试吃。</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

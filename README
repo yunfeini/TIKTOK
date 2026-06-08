@@ -1,0 +1,1 @@
+运行：uvicorn backend.app:app --reload --port 8000
