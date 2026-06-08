@@ -1,1 +1,2 @@
-运行：uvicorn backend.app:app --reload --port 8000
+-Linux 运行：uvicorn backend.app:app --reload --port 8000
+-Windows 运行：开始游戏
